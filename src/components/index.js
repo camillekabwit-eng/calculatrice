@@ -1,0 +1,1 @@
+export { default as Calculatrice } from "./calculatrice/index.jsx";
