@@ -73,25 +73,11 @@ export default function App() {
     <div
       style={{
         display: "flex",
-        gap: "20px",
         justifyContent: "center",
-        alignItems: "flex-start",
-        flexWrap: "wrap",
         padding: "20px",
       }}
     >
-      <div>
-        <p style={{ color: "#fff", textAlign: "center", fontFamily: "sans-serif" }}>
-          Version demandée (à gauche)
-        </p>
-        <UneCalculatrice avecHistorique={false} presserClavier={false} />
-      </div>
-      <div>
-        <p style={{ color: "#fff", textAlign: "center", fontFamily: "sans-serif" }}>
-          Version avec bonus (à droite)
-        </p>
-        <UneCalculatrice avecHistorique={true} presserClavier={true} />
-      </div>
+      <UneCalculatrice avecHistorique={false} presserClavier={false} />
     </div>
   );
 }
